@@ -1,0 +1,99 @@
+body{
+    font-weight: 900;
+    background: #213435;
+}
+
+.title{
+    font-family: Anton;
+    font-size: 12em;
+    font-weight: 900;
+    font-style: normal;
+    letter-spacing: 4rem;
+    margin-bottom: 0;
+    padding: 0;
+    cursor: default;
+}
+
+p{
+    margin-top: 0;
+    padding: 0;
+    font-family: Acme;
+    font-size: 1.4em;
+    color: #46685B;
+}
+
+
+
+.arrow{
+    border: none;
+    vertical-align: middle;
+    background: transparent;
+    cursor: pointer;
+}
+
+
+::-moz-selection{
+    color: #fff;
+    background: #3D9AD4;
+
+}
+
+::selection{
+    color: #fff;
+    background: #3D9AD4;
+}
+
+.shapes{
+    position: relative;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+}
+
+.shape{
+    will-change: transform;
+    position: absolute;
+    border-radius: 50%;
+}
+
+.shape.shape-1{
+    background: #46685B;
+    width: 440px;
+    height: 440px;
+    margin: -325px 0 0 -325px;
+}
+.shape.shape-2{
+    background: #A6B985;
+    width: 220px;
+    height: 220px;
+    margin: -220px 0 0 -220px;
+}
+.shape.shape-3{
+    background: #648a64;
+    width: 110px;
+    height: 110px;
+    margin: -125px 0 0 -125px;
+}
+
+.content{
+    top: 0;
+    left: 0;
+    position: absolute;
+    place-items: center;
+    display: grid;
+    height: 100vh;
+    width: 100vw;
+    background: #fff;
+    mix-blend-mode: screen;
+}
+
+.page-exit{
+    transform: translateX(0);
+    opacity: 1;
+    transition: transform 0.6s ease, opacity 0.6s ease;
+}
+
+.page-exit-active{
+    transform: translateX(100%);
+    opacity: 0;
+}
